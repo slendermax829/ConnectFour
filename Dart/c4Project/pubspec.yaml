@@ -1,0 +1,8 @@
+name: c4gameProject
+description: A Dart project that serves as the main entry point for the C4 game application.
+
+environment:
+  sdk: ^3.9.0
+
+dependencies:
+  http: ^1.5.0
